@@ -41,8 +41,10 @@ paginate_path: "/page:num/"
 google_analytics: "UA-940399-1"
 permalink: /:title/
 
-# Disqus Comments
-disqus:
-  # Leave shortname blank to disable comments site-wide.
-  # Disable comments for any post by adding `comments: false` to that post's YAML Front Matter.
-  shortname: tomhume-org
+# giscus comments (stored in this repo's GitHub Discussions)
+# Disable comments for any post by adding `comments: false` to that post's YAML Front Matter.
+giscus:
+  repo: twhume/twhume.github.io
+  repo_id: MDEwOlJlcG9zaXRvcnk5NjU4MDc4MQ==
+  category: Announcements
+  category_id: DIC_kwDOBcG0rc4DNVAa

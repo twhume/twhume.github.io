@@ -15,7 +15,7 @@ comments: true
     {% for post in paginator.posts %}
 <!--       <li> -->
         <h1><a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></h1>
-        <span class="date">{{ post.date | date: '%B %d, %Y' }} | {% if page.comments %} <a href="{{ post.url | prepend: site.baseurl }}#disqus_thread">Comments</a>{% endif %}</span>
+        <span class="date">{{ post.date | date: '%B %d, %Y' }} | {% if page.comments %} <a href="{{ post.url | prepend: site.baseurl }}#comments">Comments</a>{% endif %}</span>
     <span class="post-box">
         <p class="description">{% if post.description %}{{ post.description  }}{% else %}{{ post.content  }}{% endif %}</p>
     </span>

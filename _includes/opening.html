@@ -6,6 +6,9 @@
     image: /assets/photo.jpg
     image_alt: What the photo shows
     image_position: 8% 0     (optional: which part to keep on phones)
+    image_widths: [1200, 1800, 2600, 3600]
+                             (optional: sharper copies for wide screens, saved
+                             beside the photo as photo-1200.webp and so on)
 {%- endcomment -%}
 <header class="wrap site-header{% if include.sub %} dated{% endif %}">
   {%- include header.html -%}
@@ -14,6 +17,13 @@
 </header>
 {%- if page.image -%}
 <div class="bleed{% if include.class %} {{ include.class }}{% endif %}"{% if page.image_position %} style="--focus: {{ page.image_position }}"{% endif %}>
-  <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}">
+  {%- assign img = page.image | relative_url %}
+  <picture>
+    {%- if page.image_widths %}
+    {%- assign base = img | split: "." | first %}
+    <source type="image/webp" sizes="(max-width: 569px) 569px, 100vw" srcset="{% for w in page.image_widths %}{{ base }}-{{ w }}.webp {{ w }}w{% unless forloop.last %}, {% endunless %}{% endfor %}">
+    {%- endif %}
+    <img src="{{ img }}" alt="{{ page.image_alt | escape }}">
+  </picture>
 </div>
 {%- endif -%}

@@ -43,15 +43,15 @@ h2, .reads h3 { font-size: 24px; line-height: 32px; font-weight: 500; letter-spa
 
 /* Full-bleed photos */
 .bleed { position: relative; height: var(--bleed); overflow: hidden; }
-.bleed > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.bleed img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .bleed + main { padding-top: 44px; }
 .bleed + main .lower, .bleed + main .recent, .bleed + main .recent article:first-child { padding-top: 0; }
 /* Home: keep the ridge in the same place, however wide the window */
-.home > img { object-position: 50% min(0px, calc(var(--bleed) * .62 - 25.3vw)); }
-.octopus > img { object-position: 50% 42%; }
+.home img { object-position: 50% min(0px, calc(var(--bleed) * .62 - 25.3vw)); }
+.octopus img { object-position: 50% 42%; }
 /* About: larger than the frame, with the portrait in the middle and the face just above centre */
 .wall { --h: max(var(--bleed) * 1.44, 38vw); }
-.wall > img { inset: max(var(--bleed) - var(--h), var(--h) * -.345) auto auto calc(50% - var(--h) * 2.145); width: auto; max-width: none; height: var(--h); }
+.wall img { inset: max(var(--bleed) - var(--h), var(--h) * -.345) auto auto calc(50% - var(--h) * 2.145); width: auto; max-width: none; height: var(--h); }
 
 .dark { position: relative; overflow: hidden; background: var(--night); color: #fff; }
 .dark a { color: #fff; }
@@ -183,10 +183,10 @@ sup { line-height: 0; }
   .site-header nav { gap: 16px; margin-top: 2px; font-size: 16px; }
   .title { font-size: 47px; line-height: 56px; }
   .dated .title { margin-top: 8px; font-size: 34px; line-height: 40px; }
-  .bleed > img { object-position: var(--focus, 50% 50%); }
+  .bleed img { object-position: var(--focus, 50% 50%); }
   .bleed + main { padding-top: 28px; }
-  .home > img { object-position: 26% 40%; }
-  .octopus > img { object-position: 50% 42%; }
+  .home img { object-position: 26% 40%; }
+  .octopus img { object-position: 50% 42%; }
 
   .ad { display: flex; flex-direction: column; }
   .ad > img { position: static; width: 100%; height: auto;

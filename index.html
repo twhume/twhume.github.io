@@ -1,26 +1,5 @@
 ---
-#
-# By default, content added below the "---" mark will appear in the home page
-# between the top bar and the list of recent posts.
-# To change the home page layout, edit the _layouts/home.html file.
-# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-#
 layout: home
-comments: true
+image: /assets/hills.jpg
+image_alt: Hills in blue haze under a clear sky, with one red tower of the Golden Gate Bridge showing between them
 ---
-
-<div class="home" id="home">
-<!--    <h1 class="pageTitle">Recent Posts</h1> -->
-<!--  <ul class="posts noList"> -->
-    {% for post in paginator.posts %}
-<!--       <li> -->
-        <h1><a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></h1>
-        <span class="date">{{ post.date | date: '%B %d, %Y' }} | {% if page.comments %} <a href="{{ post.url | prepend: site.baseurl }}#comments">Comments</a>{% endif %}</span>
-    <span class="post-box">
-        <p class="description">{% if post.description %}{{ post.description  }}{% else %}{{ post.content  }}{% endif %}</p>
-    </span>
-<!--       </li> -->
-    {% endfor %}
-<!--   </ul> -->
-    <br/>
-</div>

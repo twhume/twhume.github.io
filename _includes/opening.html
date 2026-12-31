@@ -1,0 +1,19 @@
+{%- comment -%}
+  The top of a page: title and menu on one line, or on posts the menu, then the
+  title and date.
+
+  With `image` in the page's front matter, a full-bleed photo follows:
+    image: /assets/photo.jpg
+    image_alt: What the photo shows
+    image_position: 8% 0     (optional: which part to keep on phones)
+{%- endcomment -%}
+<header class="wrap site-header{% if include.sub %} dated{% endif %}">
+  {%- include header.html -%}
+  <h1 class="title">{{ include.title }}</h1>
+  {% if include.sub %}<p class="sub small">{{ include.sub }}</p>{% endif %}
+</header>
+{%- if page.image -%}
+<div class="bleed{% if include.class %} {{ include.class }}{% endif %}"{% if page.image_position %} style="--focus: {{ page.image_position }}"{% endif %}>
+  <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}">
+</div>
+{%- endif -%}

@@ -1,0 +1,5 @@
+{%- comment -%} A post's title without the stray code some early posts carry (links, escaped quotes). {%- endcomment -%}
+{%- assign clean = include.of | replace: '\"', '"' | strip_html | split: "<a " | first | strip -%}
+{%- comment -%} Keep "14 December" together when a weeknote's title wraps. {%- endcomment -%}
+{%- assign start = clean | slice: 0, 11 -%}
+{%- if clean == nil or clean == "" -%}Untitled{%- elsif start == "Weeknotes: " -%}{{ start }}{{ clean | remove_first: start | replace_first: " ", "&nbsp;" }}{%- else -%}{{ clean }}{%- endif -%}

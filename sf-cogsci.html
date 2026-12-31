@@ -1,0 +1,44 @@
+---
+layout: default
+title: SF CogSci
+description: The San Francisco Cognitive Science Reading Group meets monthly at Frontier Tower on Market to discuss either a book or a paper.
+permalink: /sf-cogsci/
+image: /assets/octopus-library.jpg
+image_alt: An octopus reading a leather-bound book in a dim library
+---
+{%- include opening.html title=page.title class="octopus" -%}
+<main class="wrap">
+  <div class="grid lower">
+    <div class="text">
+      <p>The San Francisco Cognitive Science Reading Group meets monthly at <a href="https://frontiertower.io">Frontier Tower</a> on Market to discuss either a book or a paper.</p>
+      <p>I started the group in 2023. I’d wanted to learn more about the less… <em>silicon</em>… aspects of intelligence for a while, and figured getting together with a group of like-minded people was a good route to that.</p>
+      <p>Our plan is devilishly simple:</p>
+      <ol class="steps">
+        <li>Pick a book or paper related to the field</li>
+        <li>Read it</li>
+        <li>Meet to discuss it</li>
+      </ol>
+      <p>All are welcome. We’re pitched a little more towards enthusiastic amateurs than expert academics.</p>
+    </div>
+    <ul class="side-links">
+      <li><a class="button" href="https://www.meetup.com/san-francisco-cognitive-science-meetup-group/events/">See the next meeting</a></li>
+      <li><a href="https://www.meetup.com/san-francisco-cognitive-science-meetup-group/">Join us on Meetup</a></li>
+      <li><a href="{{ "/readinggroup/" | relative_url }}">How it started, February 2023</a></li>
+      <li><a href="{{ "/2023-cogsci/" | relative_url }}">Our first year, December 2023</a></li>
+    </ul>
+  </div>
+  <h2 class="part">What we’ve read</h2>
+  {%- for year in site.data.reading_group -%}
+  <section class="reads">
+    <h3>{{ year.year }}</h3>
+    <ul>
+      {%- for item in year.reads -%}
+      <li class="grid">
+        <div><a href="{{ item.url }}">{{ item.title }}</a>{% if item.note %}<p class="small">{{ item.note }}</p>{% endif %}</div>
+        <p class="small">{{ item.by }}</p>
+      </li>
+      {%- endfor -%}
+    </ul>
+  </section>
+  {%- endfor -%}
+</main>

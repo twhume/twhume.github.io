@@ -1,0 +1,103 @@
+# What the reading group has read, newest first. Add a new book or paper at the
+# top of its year; "note" is optional.
+- year: 2026
+  reads:
+    - title: "Ingressing Minds"
+      url: https://www.mdpi.com/2409-9287/11/5/161
+      by: "Michael Levin"
+    - title: "Tapes Together Strong: The Co-evolution of Computation and Cooperation"
+      url: https://arxiv.org/abs/2609.10817
+      by: "Jha et al."
+    - title: "Behave"
+      url: https://www.amazon.com/Behave-Biology-Humans-Best-Worst/dp/0143110918
+      by: "Robert Sapolsky"
+      note: "Two sessions"
+    - title: "Reasoning Models Generate Societies of Thought"
+      url: https://arxiv.org/abs/2601.10825
+      by: "Kim et al."
+    - title: "Feeling & Knowing"
+      url: https://www.penguinrandomhouse.com/books/572664/feeling-and-knowing-by-antonio-damasio/
+      by: "Antonio Damasio"
+    - title: "Zoom In: An Introduction to Circuits"
+      url: https://distill.pub/2020/circuits/zoom-in/
+      by: "Olah et al."
+    - title: "The Edge of Sentience"
+      url: https://www.amazon.com/Edge-Sentience-Precaution-Humans-Animals/dp/0192870424
+      by: "Jonathan Birch"
+    - title: "Identifying indicators of consciousness in AI systems"
+      url: https://www.cell.com/trends/cognitive-sciences/fulltext/S1364-6613%2825%2900286-4
+      by: "Butlin et al."
+    - title: "Emergent Introspective Awareness in Large Language Models"
+      url: https://transformer-circuits.pub/2025/introspection/index.html
+      by: "Jack Lindsey"
+    - title: "Cognitive Foundations for Reasoning and Their Manifestation in LLMs"
+      url: https://arxiv.org/abs/2511.16660
+      by: "Li, Kargupta et al."
+- year: 2025
+  reads:
+    - title: "What Is Intelligence?"
+      url: https://www.amazon.com/What-Intelligence-Evolution-Computing-Antikythera/dp/0262049953
+      by: "Blaise Agüera y Arcas"
+      note: "Two sessions"
+    - title: "Biological Underpinnings for Lifelong Learning Machines"
+      url: https://www.nature.com/articles/s42256-022-00452-0
+      by: "Kudithipudi et al."
+      note: "Read for the second time, because none of us noticed we’d done it before"
+    - title: "Where Minds Come From"
+      url: https://www.youtube.com/watch?v=44W9Mw4AGT8
+      by: "Michael Levin"
+    - title: "The Book of Minds"
+      url: https://www.amazon.com/Book-Minds-Understand-Ourselves-Animals/dp/022679587X
+      by: "Philip Ball"
+      note: "Notable for kicking off a discussion of “can crabs play chess?”"
+    - title: "The Self-Evidencing Brain"
+      url: https://onlinelibrary.wiley.com/doi/abs/10.1111/nous.12062
+      by: "Jakob Hohwy"
+    - title: "Active Inference"
+      url: https://www.amazon.com/Active-Inference-Energy-Principle-Behavior/dp/0262045354
+      by: "Thomas Parr, Giovanni Pezzulo and Karl Friston"
+      note: "Two sessions"
+- year: 2024
+  reads:
+    - title: "Vehicles"
+      url: https://www.amazon.com/Vehicles-Experiments-Psychology-Valentino-Braitenberg/dp/0262521121
+      by: "Valentino Braitenberg"
+    - title: "Language is primarily a tool for communication rather than thought"
+      url: https://www.nature.com/articles/s41586-024-07522-w
+      by: "Ev Fedorenko et al."
+    - title: "A Brief History of Intelligence"
+      url: https://www.amazon.com/Brief-History-Intelligence-Humans-Breakthroughs/dp/0063286343
+      by: "Max Bennett"
+      note: "Our book of the year. We spent four sessions on it"
+    - title: "A Free Energy Principle for the Brain"
+      url: https://www.fil.ion.ucl.ac.uk/~karl/A%20free%20energy%20principle%20for%20the%20brain.pdf
+      by: "Karl Friston"
+- year: 2023
+  reads:
+    - title: "Models of the Mind"
+      url: https://www.amazon.com/Models-Mind-Engineering-Mathematics-Understanding/dp/1472966422
+      by: "Grace Lindsay"
+    - title: "Biological Underpinnings for Lifelong Learning Machines"
+      url: https://www.nature.com/articles/s42256-022-00452-0
+      by: "Kudithipudi et al."
+    - title: "Seven and a Half Lessons About the Brain"
+      url: https://www.amazon.com/Seven-Half-Lessons-About-Brain/dp/0358157145
+      by: "Lisa Feldman Barrett"
+    - title: "Whatever next?"
+      url: https://pubmed.ncbi.nlm.nih.gov/23663408/
+      by: "Andy Clark"
+    - title: "The Experience Machine"
+      url: https://www.penguinrandomhouse.com/books/608016/the-experience-machine-by-andy-clark/
+      by: "Andy Clark"
+    - title: "Building Machines That Learn and Think Like People"
+      url: https://arxiv.org/abs/1604.00289
+      by: "Lake et al."
+    - title: "Mind in Motion"
+      url: https://www.amazon.com/Mind-Motion-Action-Shapes-Thought/dp/046509306X
+      by: "Barbara Tversky"
+    - title: "The neural architecture of language"
+      url: https://www.pnas.org/doi/10.1073/pnas.2105646118
+      by: "Schrimpf et al."
+    - title: "Being You"
+      url: https://www.amazon.com/Being-You-New-Science-Consciousness/dp/1524742872
+      by: "Anil Seth"

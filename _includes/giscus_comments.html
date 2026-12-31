@@ -1,5 +1,9 @@
 {%- if page.comments != false and jekyll.environment == "production" -%}
-  <div id="comments" class="giscus"></div>
+  <section class="after">
+    <h2 id="comments">Comments</h2>
+    <p>Sign in with GitHub to leave one, or <a href="mailto:{{ site.author.email }}">email me</a>.</p>
+    <div class="giscus"></div>
+  </section>
   <script src="https://giscus.app/client.js"
           data-repo="{{ site.giscus.repo }}"
           data-repo-id="{{ site.giscus.repo_id }}"

@@ -1,24 +1,33 @@
 ---
-#
-# By default, content added below the "---" mark will appear in the home page
-# between the top bar and the list of recent posts.
-# To change the home page layout, edit the _layouts/home.html file.
-# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-#
-layout: home
-comments: true
-title: Everything
+layout: default
+title: Writing
 permalink: /archive/
+image: /assets/lagoon.jpg
+image_alt: A still lagoon at dusk, with a dark hill and cypress trees reflected in the water
+image_position: 8% 0
 ---
-
-<div class="home" id="home">
-  <ul class="posts noList">
-    {% for post in site.posts %}
-       <li>
-        <a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
-        (<span class="date">{{ post.date | date: '%B %d, %Y' }}</span>)
-       </li>
-    {% endfor %}
-<!--   </ul> -->
-    <br/>
-</div>
+{%- include opening.html title=page.title -%}
+<main class="wrap years">
+  <form class="search" role="search" action="https://www.google.com/search">
+    <input type="hidden" name="as_sitesearch" value="www.tomhume.org">
+    <input type="search" name="q" required aria-label="Search my writing" placeholder="Search">
+    <button aria-label="Search"><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="7.5" cy="7.5" r="5.5"/><path d="M11.6 11.6 17 17"/></svg></button>
+  </form>
+  {%- assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" -%}
+  {%- for year in years -%}
+  {%- capture list -%}
+    <ul>
+      {%- for post in year.items -%}
+      <li class="grid"><a href="{{ post.url | relative_url }}">{% include title.html of=post.title %}</a><time class="small" datetime="{{ post.date | date: "%Y-%m-%d" }}">{{ post.date | date: "%-d %B" }}</time></li>
+      {%- endfor -%}
+    </ul>
+  {%- endcapture -%}
+  {%- comment -%} The early, busy years stay folded until someone opens them. {%- endcomment -%}
+  {%- if year.name > "2012" -%}
+  <section class="year" id="y{{ year.name }}"><h2>{{ year.name }}</h2>{{ list }}</section>
+  {%- else -%}
+  {%- assign n = year.items | size -%}
+  <details class="year" id="y{{ year.name }}"><summary class="grid"><h2>{{ year.name }}</h2><span class="small">{% if n > 999 %}{{ n | divided_by: 1000 }},{{ n | modulo: 1000 | prepend: "00" | slice: -3, 3 }}{% else %}{{ n }}{% endif %} posts</span></summary>{{ list }}</details>
+  {%- endif -%}
+  {%- endfor -%}
+</main>

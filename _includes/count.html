@@ -1,0 +1,1 @@
+{%- assign n = site.posts | size -%}{%- assign k = n | divided_by: 1000 -%}{%- assign r = n | modulo: 1000 | prepend: "00" | slice: -3, 3 -%}{%- if k > 0 -%}{{ k }},{{ r }}{%- else -%}{{ n }}{%- endif -%}
